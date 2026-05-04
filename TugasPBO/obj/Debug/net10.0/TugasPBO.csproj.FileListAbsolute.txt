@@ -1,0 +1,14 @@
+D:\berlian\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.exe
+D:\berlian\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.deps.json
+D:\berlian\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.runtimeconfig.json
+D:\berlian\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.dll
+D:\berlian\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.pdb
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.GeneratedMSBuildEditorConfig.editorconfig
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.AssemblyInfoInputs.cache
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.AssemblyInfo.cs
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.csproj.CoreCompileInputs.cache
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.dll
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\refint\TugasPBO.dll
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.pdb
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.genruntimeconfig.cache
+D:\berlian\TugasPBO\TugasPBO\obj\Debug\net10.0\ref\TugasPBO.dll
